@@ -6,3 +6,4 @@ __pycache__/
 !.env.example
 /raw/blog/The components of agent memory _ Anthropic_files/
 /raw/sinc_v1.4.docx
+/tmp/
